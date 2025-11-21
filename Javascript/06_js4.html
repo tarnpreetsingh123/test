@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>variables(Try for var,let and const)</title>
+</head>
+<body>
+    <script>
+        // scope of the variable
+        // if (9 > 8){
+        //     const a = 10;
+        //         console.log(a);
+        //     }  
+        // console.log(a);          let will fail here
+
+        // 2.initialization
+        // const a;
+        // console.log(a)           
+                                                                       // var always pass, let 3 times fail 2 time pass, const always fail
+        // 3. re-declaration
+        // var a = 10;
+        // var a = 20;
+        // console.log(a)          //let will fail here
+
+        // 4. re-defining;
+        // const a = 10;
+        // a = 20
+        // console.log(a)
+
+        // 5. hoisting
+        a = 10;
+        console.log(a);
+        var a;                      // let will fail here
+
+
+    </script>
+</body>
+</html>

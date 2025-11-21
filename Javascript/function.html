@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+<body>
+    <script>
+        square(9);                 //function hoisting will work
+    function square(num){
+        // return num*num;
+        document.write(num*num);
+        document.write("<br>");
+    }
+    // document.write(square(9));
+    // square(9)
+
+                     // 2nd method
+
+    // square(9);                  // finction hoisting will fail
+    // let square = (num=>){
+        // document.write(num*num);
+    // }
+    square(9);
+</script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+<body>
+    <fieldset>
+        <legend>My Form</legend>
+        <form action="eg.py" id = "form1">
+            <label for="anything">User Name</label>
+            <input type ="text" placeholder="Eg: Tarn" id = "anything" name="uid">
+            <br><br>
+            <label for ="ID">Password</label>
+            <input type="password" placeholder = "Enter password" id = "ID" name = "ps">
+            <br><br>
+            
+            <input type="file">
+            
+            <p>Please select gender</p>
+            <input type = "radio" id = "id2" name = "gender" value = "boy">
+            <label for = "id2">Male</label>
+            <br>
+            <input type = "radio" id = "id3" name = "gender" value = "girl">
+            <label for = "id3">Female</label>
+            <br>
+            
+            <p>Please select locations</p>
+            <input type = "checkbox" id = "id4" name = "location" value = "bang">
+            <label for = "id4">Banglore</label>
+            <input type = "checkbox" id = "id5" name = "location" value = "del">
+            <label for = "id5">Delhi</label>
+            <br>
+            
+            <select name = "" id = "">
+                <option value = "ind">India</option>
+                <option value = "jpn">Japan</option>
+            </select>
+            
+            <input type = "reset" value = "To_reset"><br>
+            
+            <button type = "submit" form = "form1">Login</button>
+
+            <textarea name = "" id = "" rows = "10" cols = "20"></textarea>
+            
+        </form>
+    </fieldset>
+</body>
+</html>

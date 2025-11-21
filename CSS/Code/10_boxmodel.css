@@ -1,0 +1,22 @@
+div{
+    text-align: center;
+    color: violet;
+    
+    border-width: 10px;
+    border-style: ridge;
+    border-color: color-mix(in hsl shorter hue, color percentage, color percentage);
+    /* border-right: ; */
+    /* border-bottom: ; */
+    border-right-color: indianred;
+    border-left-color: gold;
+    border-top-color: blueviolet;
+    border-bottom-color: greenyellow;
+
+    padding: 20px 10px;
+    /* padding-left: ; */
+    /* padding-right: ; */
+
+    margin: 50px;
+    margin-left: 40px;
+
+}

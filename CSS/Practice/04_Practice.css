@@ -1,0 +1,20 @@
+ h1{
+    color: blueviolet;
+}
+
+.cl1{
+    color: rgb(205, 226, 43);
+}
+
+#id1{
+    color: coral;
+} 
+*{
+    color: darkslategrey;
+}
+h1:hover{
+    color: black;
+}
+a [href = "google.com"]{
+    color: brown;
+}

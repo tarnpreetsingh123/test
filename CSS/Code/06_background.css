@@ -1,0 +1,51 @@
+/* div{
+    background-color: aquamarine;
+    color: navy;
+}
+span{
+    background-color: blanchedalmond;
+    color: blueviolet;
+}
+b{
+    display:block;
+}
+.cl1{
+    width: 100px;
+    height: 100px;
+    background-color: burlywood;
+    display: inline-block;
+}
+.cl2{
+    width: 100px;
+    height: 100px;
+    background-color:magenta;
+    display: inline-block;
+}
+.cl3{
+    width: 100px;
+    height: 100px;
+    background-color:maroon;
+    display: inline-block;
+} */
+
+/* body{
+    /* background-color: aqua; */
+    /* background-image:url("./Rick_Roll_image.jpg");
+    background-repeat:no-repeat;
+    background-size: cover;
+    background-position: top;
+    background-attachment: fixed; */
+/* } */
+
+div{
+    height: 150px;
+    width: 400px;
+    border: 10px double aquamarine ;
+    /* background-color: aqua; */
+    padding: 20px;
+    /* background-clip: content-box; */
+    background-image:url("./Rick_Roll_image.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-origin: content-box;
+}

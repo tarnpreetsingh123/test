@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object</title>
+</head>
+<body>
+    <script>
+        // // 1. Object literal
+        // let student = {
+        //     Roll_no : 6,
+        //     name : "TPS",
+        //     Marks : 80,
+             
+        //     intro:function(){    
+        //     // console.log("The student with roll no. "+ this.Roll_no + "and name" + this.Roll_no + "has gotten " + this.Marks + "Marks.");
+        //     console.log(`The student with roll no. + ${student.Roll_no} + and name + ${student.Roll_no} + has gotten + ${student.Marks} + Marks.`);
+        // }}
+        // console.log(student); // print student roll_no, name, marks
+
+        // console.log(student.Roll_no);  // only prints rollno
+
+        // console.log(student["Roll_no"]);
+
+        // // console.log("The student with roll no. "+ student.Roll_no + "and name" + student.Roll_no + "has gotten " + student.Marks + "Marks.");
+        // student.intro();
+
+        // let studenta = {}
+        // studenta.name = "Itzz_TPS"
+        // console.log(studenta.name)
+
+        // // 2. Object constructor
+        // let studentb = new Object();
+        // studentb.name = "Tps";
+        // console.log(studentb.name);
+
+        // // 3. Object create
+        // let studentc = Object.create(student);
+        // console.log(studentc.Roll_no);
+        // student.reg = 4545;
+        // console.log(student.reg);
+
+        // 4. Function constructor
+        // function student(rollno,name){
+        //     this.roll = rollno;
+        //     this.studentname = name
+        // }
+        // let studentd = new student(6, "TPS");
+        // console.log(studentd.studentname);
+        // let studente = new student(1,"Itzz_TPS");
+        // console.log(studente.studentname);
+
+        // 5. Class
+        // class student{
+        //     constructor(rollno, name){
+        //         this.roll = rollno;
+        //         this.studentname = name
+        //     }
+        // }
+        // let studentf = new student(6, "TPS");
+        // console.log(studentf.studentname);
+
+        // 6. Factory function
+        // function student1(rollno, name){
+        //     return{
+        //         roll: rollno,
+        //         studentname: name
+        //     }
+        // }
+        // let studentg = new student1(6, "Itzz_TPS");
+        // console.log(studentg.studentname);
+
+        // 7. Object assign
+        let studenth = Object.assign({},studenta,studentb)
+    </script>
+</body>
+</html>

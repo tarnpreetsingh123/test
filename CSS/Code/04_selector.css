@@ -1,0 +1,23 @@
+h1{
+    color: dodgerblue;
+}
+/* 'class' - folowed by ., this is used for matching multiple element of a group*/
+.cl1{
+    color:coral
+}
+/* 'id' - folowed by #, this is used for particular element */
+#id1{
+    color: burlywood;
+}
+/* '*' - universal will be used to get styling for whole web page */
+*{
+    color: blueviolet;
+}
+/*  Hover - when we move our mouse to particular wlwment */
+h1:hover{
+    color: yellowgreen;
+}
+/* attribute - we have write that attribute inside the [] */
+a[href="flipkart.in"]{
+    color: violet;
+}
